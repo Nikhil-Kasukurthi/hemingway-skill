@@ -1,0 +1,14 @@
+{
+  "name": "hemingway-skill",
+  "owner": {
+    "name": "Nikhil Kasukurthi",
+    "url": "https://github.com/Nikhil-Kasukurthi"
+  },
+  "plugins": [
+    {
+      "name": "hemingway",
+      "source": "./",
+      "description": "A rigorous copy editor for Claude Code, inspired by the Hemingway Editor. Flags passive voice, adverbs, jargon, complex sentences, and AI slop — then rewrites."
+    }
+  ]
+}
